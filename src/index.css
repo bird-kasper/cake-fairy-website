@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1B1613;
+  --color-ink-2: #100C0A;
+  --color-gold: #B8860B;
+  --color-gold-soft: #E7C874;
+  --color-pink: #D6608F;
+  --color-pink-soft: #F6D9E4;
+  --color-cream: #FBF3EA;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-ui: "Space Grotesk", system-ui, sans-serif;
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+html { background: #100C0A; overflow-x: clip; }
+body { margin: 0; font-family: var(--font-body); color: #FBF3EA; background: transparent; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+::selection { background: #D6608F; color: #fff; }
+.font-display { font-family: var(--font-display); }
+.font-ui { font-family: var(--font-ui); }
+.eyebrow { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--color-gold-soft); }
+.split-line { overflow: hidden; display: block; }
+.split-line > span { display: inline-block; will-change: transform; }
+.mask-fade-y { mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent); }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

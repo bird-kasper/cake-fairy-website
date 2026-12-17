@@ -29,10 +29,10 @@ export default function TestimonialMarquee({ reviews }: { reviews: MarqueeReview
   const secondRow = reviews.slice(half);
   return (
     <div className="relative flex w-full flex-col items-center justify-center overflow-hidden" role="group" aria-label="Customer reviews">
-      <Marquee pauseOnHover className="[--duration:50s]">
+      <Marquee pauseOnHover className="[--duration:22s]">
         {firstRow.map((r) => <ReviewCard key={r.name} {...r} />)}
       </Marquee>
-      <Marquee reverse pauseOnHover className="[--duration:50s]">
+      <Marquee reverse pauseOnHover className="[--duration:22s]">
         {secondRow.map((r) => <ReviewCard key={r.name} {...r} />)}
       </Marquee>
       <div className="pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-ink to-transparent sm:w-1/5" />

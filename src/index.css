@@ -22,13 +22,17 @@
   --color-wall-lit: #F8F6F2;
   --color-wall-low: #F3F0EA;
   --color-baseboard: #ECE8E1;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-ui: "Space Grotesk", system-ui, sans-serif;
+}
+
+/* inline, so var(--duration) resolves on the Marquee element, not on :root. */
+@theme inline {
   --animate-marquee: marquee var(--duration) infinite linear;
   --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
   @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap))); } }
   @keyframes marquee-vertical { from { transform: translateY(0); } to { transform: translateY(calc(-100% - var(--gap))); } }
-  --font-display: "Fraunces", Georgia, serif;
-  --font-body: "Inter", system-ui, sans-serif;
-  --font-ui: "Space Grotesk", system-ui, sans-serif;
 }
 
 html.lenis, html.lenis body { height: auto; }
@@ -49,3 +53,6 @@ body { margin: 0; font-family: var(--font-body); color: var(--color-cream); back
 a:active, button:active:not(:disabled) { transform: translateY(1px); }
 button:disabled, [aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+/* The review rows are the page's one continuous motion; they keep moving even when the global reduced-motion rule slows everything else. */
+@media (prefers-reduced-motion: reduce) { .animate-marquee, .animate-marquee-vertical { animation-duration: var(--duration) !important; animation-iteration-count: infinite !important; } }

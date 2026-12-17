@@ -10,8 +10,8 @@ export default function Faq() {
   const [open, setOpen] = useState<number | null>(0);
   return (
     <section id="faq" ref={ref} className="relative bg-ink px-5 py-28 sm:px-10">
-      <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-        <Heading eyebrow="Good to know" lines={["Frequently", "asked", <span key="e" className="text-pink-soft">questions</span>]} />
+      <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <Heading lines={["Frequently", "asked", "questions"]} />
         <div>
           {FAQ.map((f, i) => (
             <div key={f.q} data-reveal className="border-b border-white/10">

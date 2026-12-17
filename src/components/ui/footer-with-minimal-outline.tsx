@@ -36,7 +36,7 @@ export default function FooterWithMinimalOutline({
   className,
 }: FooterWithMinimalOutlineProps) {
   return (
-    <footer className={cn("relative w-full overflow-hidden bg-ink-2 px-6 py-20 sm:px-8", className)}>
+    <footer className={cn("relative w-full overflow-hidden bg-ink-2 px-5 py-20 sm:px-10", className)}>
       <motion.div
         variants={containerVariants}
         initial="hidden"
@@ -56,10 +56,10 @@ export default function FooterWithMinimalOutline({
           {columns.map((col) => (
             <motion.div key={col.heading} variants={itemVariants} className="flex w-full flex-col space-y-4">
               <p className="font-ui text-xs font-semibold text-gold-soft">{col.heading}</p>
-              <ul className="list-none space-y-3 text-cream/70">
+              <ul className="list-none space-y-0 text-cream/70">
                 {col.links.map((link) => (
                   <li key={link.text}>
-                    <a className="transition-colors hover:text-pink-soft" href={link.url}>{link.text}</a>
+                    <a className="inline-flex min-h-11 items-center transition-colors hover:text-pink-soft" href={link.url}>{link.text}</a>
                   </li>
                 ))}
               </ul>
@@ -74,14 +74,14 @@ export default function FooterWithMinimalOutline({
         transition={{ duration: 0.8, ease: "easeOut" }}
         viewport={{ once: true }}
         aria-hidden
-        className="font-display mt-20 select-none whitespace-nowrap text-center font-bold leading-none text-transparent [--stroke:rgba(231,200,116,.55)]"
+        className="font-display mt-20 select-none whitespace-nowrap text-center font-bold leading-none text-transparent [--stroke:var(--color-gold-stroke)]"
         style={{ fontSize: "clamp(3rem, 14.5vw, 14rem)", WebkitTextStroke: "1.5px var(--stroke)" }}
       >
         {brandName}
       </motion.p>
 
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-start justify-between gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center">
-        <p className="text-sm text-cream/70">{copyright}. All rights reserved.</p>
+        <p className="text-sm text-cream/70">{copyright}.</p>
         <img src="assets/images/zela-badge.webp" alt="Built by Zela" width={720} height={240} loading="lazy" className="h-14 w-auto sm:h-16" />
       </div>
     </footer>

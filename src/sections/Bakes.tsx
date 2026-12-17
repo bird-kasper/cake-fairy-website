@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+
 import { gsap } from "@/lib/smooth";
 import { BAKES, MAIN_WA, wa } from "@/lib/data";
 import { Heading } from "@/components/Heading";
@@ -22,14 +22,14 @@ export default function Bakes() {
   }, []);
 
   return (
-    <section id="cakes" ref={root} className="relative overflow-hidden bg-ink-2/35 backdrop-blur-[2px] lg:flex lg:min-h-screen lg:items-center">
-      <div ref={track} className="flex flex-col gap-8 px-5 py-24 sm:px-10 lg:w-max lg:flex-row lg:items-center lg:gap-10 lg:px-[6vw] lg:py-0">
+    <section id="cakes" ref={root} className="relative overflow-hidden bg-ink-2/35 lg:flex lg:min-h-svh lg:items-center">
+      <div ref={track} className="flex flex-col gap-8 px-5 py-24 sm:px-10 lg:w-max lg:flex-row lg:items-center lg:gap-10 lg:pl-[max(2.5rem,calc((100vw-80rem)/2))] lg:pr-[6vw] lg:py-0">
         <div className="shrink-0 lg:w-[34vw]">
-          <Heading eyebrow="What we bake" lines={["A perfect cake", "for every", <span key="e" className="text-pink-soft">occasion.</span>]} />
+          <Heading lines={["A perfect cake", "for every", "occasion."]} />
           <p className="mt-8 max-w-md leading-relaxed text-cream/70">
-            Online, you can build one of our two signature cakes and see the price live. For wedding, themed or fully customised cakes, chat with your nearest branch and we'll design it together.
+            Online, you can build one of our two signature cakes and see the price live. For wedding, themed or fully customised cakes, chat with your nearest branch and we’ll design it together.
           </p>
-          <p className="mt-6 hidden font-ui text-xs text-gold-soft lg:block">Keep scrolling →</p>
+          <p className="mt-6 hidden font-ui text-xs text-gold-soft lg:block">Keep scrolling</p>
         </div>
         {BAKES.map((b, i) => (
           <article key={b.title} className="bake-card group relative shrink-0 overflow-hidden rounded-[2rem] border border-white/10 bg-black lg:h-[68vh] lg:w-[30vw]">
@@ -43,7 +43,7 @@ export default function Bakes() {
               <p className="mt-2 max-w-xs text-sm text-cream/75">{b.copy}</p>
               <a href={wa(MAIN_WA, `Hi Cake Fairy, ${b.msg}`)} target="_blank" rel="noreferrer"
                 className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-gold-soft/50 px-5 py-2.5 font-ui text-[13px] font-semibold text-gold-soft transition hover:bg-gold-soft hover:text-ink">
-                Chat on WhatsApp <ArrowUpRight size={14} />
+                Chat on WhatsApp
               </a>
             </div>
           </article>

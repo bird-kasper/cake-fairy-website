@@ -3,9 +3,9 @@ import { gsap, ScrollTrigger, useLenis } from "@/lib/smooth";
 import { bgReady, firstReady } from "@/lib/preload";
 import { NAME_CAKE, NAME_FAIRY, NAME_VIEWBOX } from "@/lib/name-path";
 
-const PINK = "#F80868"; // sampled from the logo
-const GREY = "#383838";
-const GOLD = "#B8860B";
+const PINK = "var(--color-logo-pink)"; // sampled from the logo
+const GREY = "var(--color-logo-grey)";
+const GOLD = "var(--color-gold)";
 
 declare global { interface Window { __cfIntroDone?: boolean } }
 export const introWanted = () =>
@@ -133,15 +133,15 @@ export default function Intro({ onDone }: { onDone: () => void }) {
 
   // Plaster: one continuous off-white with a baseboard. No shadow, edge or gradient across the middle, so the
   // division is invisible until the wall starts to open. The right half overlaps by 1px to hide any hairline.
-  const wall = { background: "linear-gradient(180deg,#EDEAE4 0%,#F8F6F2 14%,#FAF8F5 80%,#F3F0EA 100%)" };
+  const wall = { background: "linear-gradient(180deg,var(--color-wall-top) 0%,var(--color-wall-lit) 14%,var(--color-wall) 80%,var(--color-wall-low) 100%)" };
 
   return (
     <div ref={root} className="fixed inset-0 z-[100] overflow-hidden" role="dialog" aria-label="Welcome to Cake Fairy">
       <div data-wall-l className="absolute inset-y-0 left-0 w-1/2" style={wall}>
-        <div data-clip className="absolute inset-0 overflow-hidden"><div className="absolute inset-x-0 bottom-0 h-[9%] border-t border-ink/10 bg-[#ECE8E1]" /></div>
+        <div data-clip className="absolute inset-0 overflow-hidden"><div className="absolute inset-x-0 bottom-0 h-[9%] border-t border-ink/10 bg-baseboard" /></div>
       </div>
       <div data-wall-r className="absolute inset-y-0 right-0 w-[calc(50%+1px)]" style={wall}>
-        <div data-clip className="absolute inset-0 overflow-hidden"><div className="absolute inset-x-0 bottom-0 h-[9%] border-t border-ink/10 bg-[#ECE8E1]" /></div>
+        <div data-clip className="absolute inset-0 overflow-hidden"><div className="absolute inset-x-0 bottom-0 h-[9%] border-t border-ink/10 bg-baseboard" /></div>
       </div>
 
       <div data-content className="absolute inset-x-0 top-[44%] flex -translate-y-1/2 flex-col items-center justify-center gap-6 px-6 sm:flex-row sm:gap-8">

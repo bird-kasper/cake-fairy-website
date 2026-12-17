@@ -1,3 +1,5 @@
+/* Hallmark · v2.0.0 · theme: Cake Fairy brand (kept by request) · genre: editorial · material: photo · polish of an existing build, not a redesign */
+/* Hallmark · pre-emit critique: P3 H4 E4 S4 R4 V4 · weakest: P, the brand voice is warm but not argued; kept the owner copy rather than invent claims */
 @import "tailwindcss";
 
 @theme {
@@ -8,6 +10,22 @@
   --color-pink: #D6608F;
   --color-pink-soft: #F6D9E4;
   --color-cream: #FBF3EA;
+  --color-gold-stroke: rgba(231, 200, 116, 0.55);
+  --color-card: #241D19;
+  --color-go: #1F9D55;
+  --color-go-hover: #188046;
+  --color-pink-hover: #E06F9D;
+  --color-logo-pink: #F80868;
+  --color-logo-grey: #383838;
+  --color-wall: #FAF8F5;
+  --color-wall-top: #EDEAE4;
+  --color-wall-lit: #F8F6F2;
+  --color-wall-low: #F3F0EA;
+  --color-baseboard: #ECE8E1;
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap))); } }
+  @keyframes marquee-vertical { from { transform: translateY(0); } to { transform: translateY(calc(-100% - var(--gap))); } }
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
   --font-ui: "Space Grotesk", system-ui, sans-serif;
@@ -17,13 +35,17 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: hidden; }
 
-html { background: #100C0A; overflow-x: clip; }
-body { margin: 0; font-family: var(--font-body); color: #FBF3EA; background: transparent; -webkit-font-smoothing: antialiased; overflow-x: clip; }
-::selection { background: #D6608F; color: #fff; }
+html { background: var(--color-ink-2); overflow-x: clip; }
+body { margin: 0; font-family: var(--font-body); color: var(--color-cream); background: transparent; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+::selection { background: var(--color-pink); color: var(--color-cream); }
 .font-display { font-family: var(--font-display); }
 .font-ui { font-family: var(--font-ui); }
-.eyebrow { font-family: var(--font-ui); font-size: 14px; font-weight: 500; color: var(--color-gold-soft); }
 .split-line { overflow: hidden; display: block; }
 .split-line > span { display: inline-block; will-change: transform; }
-.mask-fade-y { mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent); }
+.mask-fade-y { mask-image: linear-gradient(to bottom, transparent, var(--color-ink-2) 12%, var(--color-ink-2) 88%, transparent); }
 @media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* States every control shares: pressed and disabled. */
+a:active, button:active:not(:disabled) { transform: translateY(1px); }
+button:disabled, [aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }

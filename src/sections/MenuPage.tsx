@@ -39,13 +39,12 @@ export default function MenuPage() {
       <section className="relative min-h-[88svh] overflow-hidden px-5 pb-20 pt-40 sm:px-10">
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.2fr_1fr]">
           <div>
-            <p data-reveal className="eyebrow mb-6">Freshly made · Beautifully served</p>
             <h1 data-lines className="font-display text-[clamp(3rem,8.5vw,7.5rem)] font-medium leading-[0.96] tracking-tight">
               <span className="split-line pb-[0.1em]"><span>Good food.</span></span>
-              <span className="split-line pb-[0.1em]"><span className="font-normal  text-pink-soft">Fairy-tale moments.</span></span>
+              <span className="split-line pb-[0.1em]"><span>Fairy-tale moments.</span></span>
             </h1>
-            <p data-reveal className="mt-8 max-w-lg text-lg leading-relaxed text-cream/75">Explore the Fairy Café menu — relaxed breakfasts, satisfying meals, sweet treats and refreshing drinks. Prices in US dollars.</p>
-            <a data-reveal href={wa(MENU_WA, "Hi Cake Fairy, I'd like to order from the menu.")} target="_blank" rel="noreferrer" className="mt-9 inline-block rounded-full bg-pink px-8 py-4 font-ui text-[15px] font-semibold text-white hover:bg-pink/85">Order on WhatsApp ↗</a>
+            <p data-reveal className="mt-8 max-w-lg text-lg leading-relaxed text-cream/75">Relaxed breakfasts, satisfying meals, sweet treats and drinks. Prices in US dollars.</p>
+            <a data-reveal href={wa(MENU_WA, "Hi Cake Fairy, I’d like to order from the menu.")} target="_blank" rel="noreferrer" className="mt-9 inline-block rounded-full bg-pink px-8 py-4 font-ui text-[15px] font-semibold text-white hover:bg-pink/85">Order on WhatsApp</a>
           </div>
           <div className="grid grid-cols-3 gap-3">
             {MENU_PHOTOS.slice(0, 5).map((p, i) => (
@@ -85,7 +84,7 @@ export default function MenuPage() {
                   {c.items.map((i) => (
                     <li key={i.name} className="group flex items-start justify-between gap-6 border-b border-white/[0.07] py-5">
                       <div>
-                        <h3 className="font-display text-xl font-medium transition group-hover:text-gold-soft">{i.name}{i.popular && <span className="ml-3 rounded-full bg-pink/20 px-2.5 py-0.5 align-middle font-ui text-[10px] font-bold tracking-widest text-pink-soft">Popular</span>}</h3>
+                        <h3 className="font-display text-xl font-medium transition group-hover:text-gold-soft">{i.name}{i.popular && <span className="ml-3 rounded-full bg-pink/20 px-2.5 py-0.5 align-middle font-ui text-xs font-medium text-pink-soft">Popular</span>}</h3>
                         {i.desc && <p className="mt-1 max-w-xl text-sm leading-relaxed text-cream/65">{i.desc}</p>}
                       </div>
                       <p className="shrink-0 text-right font-display text-xl text-gold-soft">{i.price}{i.note && <span className="ml-1 font-ui text-xs text-cream/65">{i.note}</span>}</p>
@@ -101,8 +100,8 @@ export default function MenuPage() {
 
       <section className="bg-pink-soft px-5 py-24 text-center text-ink sm:px-10">
         <Heading light className="mx-auto max-w-3xl [&_h2]:text-center [&_p]:justify-center" lines={["Craving something lovely?"]} />
-        <p data-reveal className="mx-auto mt-6 max-w-md text-ink/70">Message our team on WhatsApp to place your order. We'll help you with the details.</p>
-        <a data-reveal href={wa(MENU_WA, "Hi Cake Fairy, I'd like to order from the menu.")} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-full bg-ink px-8 py-4 font-ui text-sm font-semibold text-cream hover:bg-pink">Order on WhatsApp ↗</a>
+        <p data-reveal className="mx-auto mt-6 max-w-md text-ink/70">Message our team on WhatsApp to place your order. We’ll help you with the details.</p>
+        <a data-reveal href={wa(MENU_WA, "Hi Cake Fairy, I’d like to order from the menu.")} target="_blank" rel="noreferrer" className="mt-8 inline-block rounded-full bg-ink px-8 py-4 font-ui text-sm font-semibold text-cream hover:bg-pink">Order on WhatsApp</a>
       </section>
     </main>
   );

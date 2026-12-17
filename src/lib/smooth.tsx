@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 const Ctx = createContext<Lenis | null>(null);
 export const useLenis = () => useContext(Ctx);
 
-/** One Lenis instance, driven by GSAP's ticker so ScrollTrigger and smooth scroll never drift apart. */
+/** One Lenis instance, driven by GSAP’s ticker so ScrollTrigger and smooth scroll never drift apart. */
 export function SmoothScroll({ children }: { children: ReactNode }) {
   const [lenis, setLenis] = useState<Lenis | null>(null);
   useEffect(() => {

@@ -12,7 +12,7 @@ export const BACKDROP_IMAGE = "assets/images/scroll-bg.webp";
 export const BRANCHES = [
   { id: "byo", name: "Bulawayo", line: "Shop 105, Robert Mugabe Way", note: "Opposite World of Life, between 10th & 11th Avenue", phone: "+263 773 218 242", wa: "263773218242",
     map: "https://www.google.com/maps/search/?api=1&query=Cake+Fairy+Bulawayo" },
-  { id: "joina", name: "Harare — Joina City", line: "Shop 208", note: "Joina City, Harare", phone: "+263 71 782 4009", wa: "263717824009",
+  { id: "joina", name: "Harare, Joina City", line: "Shop 208", note: "Joina City, Harare", phone: "+263 71 782 4009", wa: "263717824009",
     map: "https://www.google.com/maps/search/?api=1&query=Joina+City+Harare" },
   { id: "avondale", name: "Harare — Avondale", line: "Shop 5, Hilary House", note: "Avondale, Harare", phone: "+263 78 155 8755", wa: "263781558755",
     map: "https://www.google.com/maps/search/?api=1&query=Avondale+Harare" },
@@ -28,10 +28,10 @@ export const wa = (num: string, text: string) => `https://wa.me/${num}?text=${en
 export const MAIN_WA = BRANCHES[0].wa;
 
 export const BAKES = [
-  { title: "Wedding", copy: "Enjoy your special day with a perfect cake. We'll design it with you.", img: "assets/images/cakes/wedding.webp", msg: "I'd like to enquire about a wedding cake." },
-  { title: "Customized", copy: "Tell us your theme, we'll tell your story.", img: "assets/images/cakes/customized.webp", msg: "I'd like to enquire about a customized cake." },
-  { title: "Desserts", copy: "A mouth-watering finish to any meal.", img: "assets/images/cakes/desserts.webp", msg: "I'd like to enquire about desserts." },
-  { title: "3D Sculpted", copy: "It looks even better in three dimensions.", img: "assets/images/cakes/3d.webp", msg: "I'd like to enquire about a 3D sculpted cake." },
+  { title: "Wedding", copy: "Enjoy your special day with a perfect cake. We’ll design it with you.", img: "assets/images/cakes/wedding.webp", msg: "I’d like to enquire about a wedding cake." },
+  { title: "Customized", copy: "Tell us your theme, we’ll tell your story.", img: "assets/images/cakes/customized.webp", msg: "I’d like to enquire about a customized cake." },
+  { title: "Desserts", copy: "A mouth-watering finish to any meal.", img: "assets/images/cakes/desserts.webp", msg: "I’d like to enquire about desserts." },
+  { title: "3D Sculpted", copy: "It looks even better in three dimensions.", img: "assets/images/cakes/3d.webp", msg: "I’d like to enquire about a 3D sculpted cake." },
 ];
 
 export const STATS = [
@@ -42,9 +42,9 @@ export const STATS = [
 ];
 
 export const REVIEWS = [
-  { name: "Mbongeni Moyo", meta: "Local Guide · 13 reviews", stars: 4, text: "Are you a lover of cakes, pancakes, donuts, cupcakes or all things flour and creamy? Cake Fairy is your place. Plan that event with peace of mind — they will bake and cream your event to your satisfaction." },
-  { name: "Va Zivhave", meta: "Local Guide · 63 reviews", stars: 5, text: "It's a busy but pleasant environment. The cakes are great and delivered on time. Shout out to Tafadzwa for her excellent customer service." },
-  { name: "Hloniphani Tshuma", meta: "Local Guide · 23 reviews", stars: 5, text: "It's on point. Best cakes in BYO." },
+  { name: "Mbongeni Moyo", meta: "Local Guide, 13 reviews", stars: 4, text: "Are you a lover of cakes, pancakes, donuts, cupcakes or all things flour and creamy? Cake Fairy is your place. Plan that event with peace of mind — they will bake and cream your event to your satisfaction." },
+  { name: "Va Zivhave", meta: "Local Guide, 63 reviews", stars: 5, text: "It’s a busy but pleasant environment. The cakes are great and delivered on time. Shout out to Tafadzwa for her excellent customer service." },
+  { name: "Hloniphani Tshuma", meta: "Local Guide, 23 reviews", stars: 5, text: "It’s on point. Best cakes in BYO." },
   { name: "Fidel Loco Nkobi", meta: "2 reviews", stars: 4, text: "Lovely experience, friendly staff." },
 ];
 
@@ -59,9 +59,9 @@ export const CLASSES = [
 export const FAQ = [
   { q: "How far in advance do I need to order?", a: "For a Cake Fairy Cake or Vintage Heart Cake, we recommend at least 24 hours' notice. Themed, custom or wedding cakes need more lead time — 24 to 48 hours, and for wedding cakes ideally 3 months, though shorter notice may be possible. WhatsApp your nearest branch to check a date." },
   { q: "Do you deliver?", a: "Yes, subject to availability: from $5 to $15 within the CBD and from $10 for other areas depending on distance. You can also collect from any of our three branches between 10:00 AM and 6:00 PM." },
-  { q: "What if I need a cake tomorrow?", a: "WhatsApp your nearest branch directly. Depending on the day and how busy we are, short-notice orders are sometimes possible, especially the standard Cake Fairy Cake. It isn't guaranteed through the online form, so a quick chat is the fastest way to find out." },
-  { q: "Are your cakes nut-free?", a: "We can't guarantee any cake is completely nut-free. All our cakes are prepared in premises where nuts are used and cross-contact is possible. If you have a nut allergy, tell us when ordering so we can advise you." },
-  { q: "Can I pay in USD cash?", a: "Online orders are confirmed with full payment upfront via EcoCash, OneMoney, Visa/Mastercard, InnBucks or FBC bank transfer. If you'd rather pay cash, WhatsApp your nearest branch to arrange your order and payment in person." },
+  { q: "What if I need a cake tomorrow?", a: "WhatsApp your nearest branch directly. Depending on the day and how busy we are, short-notice orders are sometimes possible, especially the standard Cake Fairy Cake. It isn’t guaranteed through the online form, so a quick chat is the fastest way to find out." },
+  { q: "Are your cakes nut-free?", a: "We can’t guarantee any cake is completely nut-free. All our cakes are prepared in premises where nuts are used and cross-contact is possible. If you have a nut allergy, tell us when ordering so we can advise you." },
+  { q: "Can I pay in USD cash?", a: "Online orders are confirmed with full payment upfront via EcoCash, OneMoney, Visa/Mastercard, InnBucks or FBC bank transfer. If you’d rather pay cash, WhatsApp your nearest branch to arrange your order and payment in person." },
 ];
 
 import galleryMeta from "./gallery.json";
@@ -118,7 +118,7 @@ export const MENU: MenuCat[] = [
   { name: "Mocktails", note: "All mocktails $3", items: [ { name: "Malawi Shandy", price: "$3.00" }, { name: "Pink Rose", price: "$3.00" }, { name: "Fairy Breeze", price: "$3.00" }, { name: "Single Fairy", price: "$3.00" } ] },
   { name: "Beers", items: [ { name: "Pints 350ml", price: "$2.50", desc: "Castle Lite, Black Label and more" }, { name: "Cans 500ml", price: "$3.00" }, { name: "Cans 330ml", price: "$2.00" } ] },
   { name: "Ciders", items: [ { name: "Ciders", price: "", desc: "Savanna, Belgravia, Brutal Fruit, Hunters, Bernini" } ] },
-  { name: "Shooters", items: [ { name: "Gordon's / Vodka", price: "$1.00" }, { name: "Tequila Shots", price: "$1.00" }, { name: "Jägermeister", price: "$2.00" }, { name: "Hennessy", price: "$3.00" } ] },
+  { name: "Shooters", items: [ { name: "Gordon’s / Vodka", price: "$1.00" }, { name: "Tequila Shots", price: "$1.00" }, { name: "Jägermeister", price: "$2.00" }, { name: "Hennessy", price: "$3.00" } ] },
 ];
 export const MENU_WA = "263773009749";
 export const MENU_PHOTOS = [
